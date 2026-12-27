@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="85mm" height="55mm" viewBox="0 0 850 550" role="img" aria-label="Carte Glao V2 métal recto graphique">
+  <title>Glao  carte métal V2 recto (concept graphique)</title>
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2C3230"/>
+      <stop offset="45%" stop-color="#161A19"/>
+      <stop offset="100%" stop-color="#3A403E"/>
+    </linearGradient>
+    <pattern id="grain" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <line x1="0" y1="0" x2="0" y2="4" stroke="#fff" stroke-width="1" opacity="0.04"/>
+    </pattern>
+  </defs>
+
+  <rect width="850" height="550" rx="8" fill="url(#steel)"/>
+  <rect width="850" height="550" rx="8" fill="url(#grain)"/>
+
+  <!-- Bandes diagonales gravées (signal) -->
+  <g stroke="#C8D0CE" stroke-opacity="0.28" stroke-width="10" fill="none">
+    <path d="M-40 420 L520 -40"/>
+    <path d="M20 520 L580 -40"/>
+    <path d="M80 560 L640 0"/>
+    <path d="M160 580 L720 20"/>
+    <path d="M260 600 L820 40"/>
+    <path d="M380 620 L900 80"/>
+  </g>
+  <g stroke="#0E4D42" stroke-opacity="0.55" stroke-width="22" fill="none">
+    <path d="M-20 500 L560 -40"/>
+    <path d="M100 580 L680 -20"/>
+    <path d="M300 620 L860 40"/>
+  </g>
+
+  <!-- Triangle émail orange -->
+  <path d="M620 70 L760 310 L480 310 Z" fill="#C2410C"/>
+  <path d="M620 70 L760 310 L480 310 Z" fill="none" stroke="#E8EEEC" stroke-opacity="0.25" stroke-width="2"/>
+
+  <!-- Wordmark coupé (dramatique) -->
+  <text x="-10" y="470" fill="#E8EEEC" font-family="Georgia, 'Times New Roman', serif" font-size="128" font-weight="700" letter-spacing="-6">GLAV</text>
+
+  <text x="48" y="520" fill="#9AA8A5" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="4">MÉTAL · SIGNAL</text>
+</svg>

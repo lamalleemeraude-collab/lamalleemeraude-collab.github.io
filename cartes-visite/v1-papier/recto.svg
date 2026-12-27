@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="85mm" height="55mm" viewBox="0 0 850 550" role="img" aria-label="Carte Glao V1 recto graphique">
+  <title>Glao  carte V1 recto (concept graphique)</title>
+
+  <!-- Fond émeraude -->
+  <rect width="850" height="550" fill="#0E4D42"/>
+
+  <!-- Signal géant coupée par le bord droit -->
+  <g transform="translate(455,-30)">
+    <!-- Triangle signal -->
+    <path d="M198 20 L320 210 L76 210 Z" fill="#C2410C"/>
+    <!-- Mât / fuseau bandé -->
+    <path d="M118 210 H278 L318 548 H78 Z" fill="#F3F4F0"/>
+    <path d="M112 268 H284 L292 330 H104 Z" fill="#C2410C"/>
+    <path d="M104 330 H292 L300 400 H96 Z" fill="#083A31"/>
+    <path d="M96 400 H300 L308 470 H88 Z" fill="#C2410C"/>
+    <path d="M88 470 H308 L314 530 H82 Z" fill="#0E4D42"/>
+    <!-- Filets -->
+    <path d="M112 268 H284" stroke="#0E4D42" stroke-width="4"/>
+    <path d="M104 330 H292" stroke="#F3F4F0" stroke-width="4"/>
+    <path d="M96 400 H300" stroke="#0E4D42" stroke-width="4"/>
+    <!-- Embase -->
+    <rect x="55" y="530" width="288" height="28" rx="8" fill="#083A31"/>
+    <rect x="95" y="548" width="208" height="22" rx="6" fill="#1A6355"/>
+  </g>
+
+  <!-- Barre signal -->
+  <rect x="48" y="48" width="72" height="10" rx="2" fill="#C2410C"/>
+
+  <!-- Wordmark vertical (remarquable) -->
+  <g transform="translate(78,500) rotate(-90)">
+    <text fill="#F3F4F0" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" letter-spacing="-2">GLAV</text>
+  </g>
+
+  <text x="48" y="520" fill="#C9D6D3" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="3.5">CÔTE DÉMERAUDE</text>
+</svg>

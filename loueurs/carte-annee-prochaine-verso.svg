@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="85mm" height="55mm" viewBox="0 0 850 550" role="img" aria-label="Carte À l'année prochaine — verso">
+  <title>Carte fidélité Maison Plein Soleil — verso</title>
+  <rect width="850" height="550" fill="#FFFBF0"/>
+  <rect x="1" y="1" width="848" height="548" fill="none" stroke="#E8D9A8" stroke-width="2"/>
+  <text x="425" y="160" text-anchor="middle" fill="#B45309" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="5">RÉSERVER EN DIRECT</text>
+  <text x="425" y="250" text-anchor="middle" fill="#1A2E1A" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700">06 12 34 56 78</text>
+  <text x="425" y="310" text-anchor="middle" fill="#1A2E1A" fill-opacity="0.8" font-family="Helvetica, Arial, sans-serif" font-size="22">bonjour@maison-pleinsoleil.fr</text>
+  <text x="425" y="400" text-anchor="middle" fill="#1A2E1A" fill-opacity="0.55" font-family="Helvetica, Arial, sans-serif" font-size="20">Saint-Lunaire · maison-pleinsoleil.fr</text>
+</svg>

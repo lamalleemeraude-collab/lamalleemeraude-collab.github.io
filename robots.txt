@@ -1,0 +1,9 @@
+User-Agent: *
+Allow: /
+Disallow: /reserver
+Disallow: /brief
+Disallow: /brief-envoye
+Disallow: /merci
+Disallow: /outils/
+
+Sitemap: https://glavcommunication.fr/sitemap.xml

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="85mm" height="55mm" viewBox="0 0 850 550" role="img" aria-label="Carte À l'année prochaine — recto Maison Plein Soleil">
+  <title>Carte fidélité Maison Plein Soleil — recto</title>
+  <rect width="850" height="550" fill="#F5C518"/>
+  <text x="425" y="250" text-anchor="middle" fill="#1A2E1A" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700">À l'année</text>
+  <text x="425" y="320" text-anchor="middle" fill="#1A2E1A" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700">prochaine</text>
+  <text x="425" y="420" text-anchor="middle" fill="#1A2E1A" fill-opacity="0.65" font-family="Helvetica, Arial, sans-serif" font-size="18" letter-spacing="4">MAISON PLEIN SOLEIL</text>
+</svg>

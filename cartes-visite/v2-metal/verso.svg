@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="85mm" height="55mm" viewBox="0 0 850 550" role="img" aria-label="Carte Glao V2 métal verso graphique">
+  <title>Glao  carte métal V2 verso (concept graphique)</title>
+  <defs>
+    <linearGradient id="steel2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#222826"/>
+      <stop offset="100%" stop-color="#101413"/>
+    </linearGradient>
+    <pattern id="grain2" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#fff" stroke-width="1" opacity="0.03"/>
+    </pattern>
+  </defs>
+
+  <rect width="850" height="550" rx="8" fill="url(#steel2)"/>
+  <rect width="850" height="550" rx="8" fill="url(#grain2)"/>
+
+  <!-- Encoche orange (détail mémorable) -->
+  <rect x="0" y="200" width="14" height="150" fill="#C2410C"/>
+
+  <!-- Panneau droit -->
+  <rect x="520" y="0" width="330" height="550" fill="#0C0F0E" opacity="0.55"/>
+
+  <!-- Téléphone XXL = signature graphique -->
+  <text x="48" y="250" fill="#E8EEEC" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-2">06 64</text>
+  <text x="48" y="330" fill="#E8EEEC" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-2">68 61 60</text>
+
+  <text x="48" y="420" fill="#C2410C" font-family="Georgia, 'Times New Roman', serif" font-size="28">François</text>
+  <text x="48" y="460" fill="#9AA8A5" font-family="Helvetica, Arial, sans-serif" font-size="16">bonjour@glavcommunication.fr</text>
+  <text x="48" y="495" fill="#C8D0CE" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">studioglav.fr</text>
+
+  <rect x="580" y="300" width="180" height="180" rx="6" fill="#151817" stroke="#C8D0CE" stroke-opacity="0.2"/>
+  <image x="598" y="318" width="144" height="144" xlink:href="../qr-studioglav-metal.png"/>
+</svg>

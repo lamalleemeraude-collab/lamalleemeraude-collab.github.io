@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#16181a"/>
+  <g transform="translate(80, 190)">
+    <path d="M40 8C22.32 8 8 22.32 8 40C8 57.68 22.32 72 40 72C52.4 72 63.1 64.9 68 54.4L57.2 48.8C54.1 55.1 47.6 59.4 40 59.4C29.3 59.4 20.6 50.7 20.6 40C20.6 29.3 29.3 20.6 40 20.6C47.6 20.6 54.1 24.9 57.2 31.2L68 25.6C63.1 15.1 52.4 8 40 8Z" fill="#FFFFFF"/>
+    <path d="M40 34.4H66.4V45.6H40V34.4Z" fill="#FFFFFF"/>
+    <text x="88" y="52" font-family="Georgia, serif" font-size="48" font-weight="600" letter-spacing="4" fill="#FFFFFF">GLAV</text>
+  </g>
+  <text x="80" y="340" font-family="Georgia, serif" font-size="54" font-weight="600" fill="#FFFFFF">Communication</text>
+  <text x="80" y="420" font-family="Arial, sans-serif" font-size="26" fill="#A8ADB2">Stratégie et direction artistique · Côte d'Émeraude</text>
+</svg>
